@@ -1,1 +1,1 @@
-# BekoNews
+# HamzaNews
